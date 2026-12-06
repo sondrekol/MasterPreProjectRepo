@@ -1,0 +1,9 @@
+.DS_Store
+.vscode/
+__pycache__/
+
+# Rust build output
+Algorithm/target/
+
+# Dataset (binaries and labels) is not tracked
+ResultGeneration/CustomSet/
