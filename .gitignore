@@ -4,5 +4,7 @@ __pycache__/
 
 Algorithm/target/
 
-ResultGeneration/CustomSet/
+ResultGeneration/CustomSet/*/*
 !ResultGeneration/CustomSet/*/metadata.json
+ResultGeneration/CustomSet.tar.xz
+ResultGeneration/CustomSet.tar.xz.part
