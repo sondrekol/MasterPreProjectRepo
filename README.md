@@ -16,8 +16,6 @@ from unknown instruction set architectures.
   - `fetch_dataset.py`: downloads the binaries from the
     [Dataset release](https://github.com/sondrekol/MasterPreProjectRepo/releases/tag/Dataset),
     checks the SHA-256 and unpacks them into `CustomSet/`.
-  - `make_customset.py`: records how the binaries were made (Debian packages and Bootlin
-    builds), and can rebuild them on Linux x86-64. Not needed to reproduce the results.
 
 ## Build
 
